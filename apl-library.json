@@ -1,0 +1,20 @@
+{
+  "name": "geneplus_tools_test",
+  "package": "geneplus-tools-test",
+  "version": "1.0.0",
+  "title": "مكتبة geneplus_tools_test — مكتبة geneplus_tools_test للغة APL للغة APL",
+  "description": "مكتبة geneplus_tools_test للغة APL. كلمات عربية للغة APL تلف حزمة geneplus_tools_test.",
+  "entry": "geneplus_tools_test_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geneplus-tools-test"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geneplus_tools_test"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geneplus_tools_test"
+}
